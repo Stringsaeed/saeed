@@ -462,7 +462,7 @@ export function Desktop({ data }: { data: SiteData }) {
           ))}
         </nav>
         <span className={s.clock}>
-          Dubai <LocalClock />
+          Cairo <LocalClock />
         </span>
       </header>
 

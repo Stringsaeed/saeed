@@ -207,7 +207,7 @@ export function build(data: SiteData): Pane[] {
         ],
         [
           "Where",
-          "Dubai, UAE",
+          "Cairo, Egypt",
         ],
       ],
       lines: [

@@ -54,7 +54,7 @@ function pins(data: SiteData): Pin[] {
       n: 8,
       name: "GND",
       type: "PWR",
-      text: "Ground. Dubai, UAE",
+      text: "Ground. Cairo, Egypt",
     },
     {
       n: 9,
@@ -191,7 +191,7 @@ export function Datasheet({ data }: { data: SiteData }) {
             </div>
             <div>
               <dt>Origin</dt>
-              <dd>Dubai, UAE</dd>
+              <dd>Cairo, Egypt</dd>
             </div>
             <div>
               <dt>Local time</dt>

@@ -170,7 +170,7 @@ export function Frame({
           data-analytics-destination="Home"
           data-analytics-location="Header"
         >
-          <b>saeed</b>@dubai <i>~/site</i> <em>(main)</em>
+          <b>saeed</b>@cairo <i>~/site</i> <em>(main)</em>
         </Link>
         <nav className={s.tabs} aria-label="Tabs">
           {tabs.map((path, index) => (

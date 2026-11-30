@@ -5,13 +5,29 @@ import { useEffect, useState } from "react";
 // The time where I am, to the second. The server cannot know the visitor's
 // clock, so the first paint holds the place with dashes of the same width
 // and the time arrives after hydration.
+const TIME_ZONE = "Africa/Cairo";
+
 const format = new Intl.DateTimeFormat("en-GB", {
-  timeZone: "Asia/Dubai",
+  timeZone: TIME_ZONE,
   hour: "2-digit",
   minute: "2-digit",
   second: "2-digit",
   hourCycle: "h23",
 });
+
+const zoneOffset = new Intl.DateTimeFormat("en-US", {
+  timeZone: TIME_ZONE,
+  timeZoneName: "longOffset",
+});
+
+// Cairo is EET (UTC+2) in standard time and EEST (UTC+3) during daylight
+// saving. Intl supplies the offset, so the label follows the IANA rules.
+function cairoZoneLabel(date: Date) {
+  const offset = zoneOffset
+    .formatToParts(date)
+    .find((part) => part.type === "timeZoneName")?.value;
+  return offset?.includes("+03") ? "EEST" : "EET";
+}
 
 export function LocalClock({ className }: { className?: string }) {
   const [now, setNow] = useState<Date | null>(null);
@@ -39,7 +55,8 @@ export function LocalClock({ className }: { className?: string }) {
       dateTime={now?.toISOString()}
       suppressHydrationWarning
     >
-      {now ? format.format(now) : "--:--:--"} GST
+      {now ? format.format(now) : "--:--:--"}{" "}
+      {cairoZoneLabel(now ?? new Date())}
     </time>
   );
 }

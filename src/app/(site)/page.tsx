@@ -134,7 +134,7 @@ export default async function Home() {
         {/* Where I am and the time there, in the bottom right corner,
             across from the contact links. */}
         <p className="backdrop-plate self-end text-right font-mono text-sm leading-6 text-muted-foreground tabular-nums fit:col-start-2 fit:row-start-2 fit:justify-self-end">
-          Dubai, UAE
+          Cairo, Egypt
           <br />
           <LocalClock />
         </p>

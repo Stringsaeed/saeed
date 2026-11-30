@@ -63,7 +63,7 @@ function panes(data: SiteData): Pane[] {
           fields: [
             [
               "where",
-              "Dubai, UAE",
+              "Cairo, Egypt",
             ],
             [
               "shipped",

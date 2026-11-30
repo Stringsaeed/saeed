@@ -163,7 +163,7 @@ export function siteFiles(
       "Posts are in blog/. `git log` prints the history.",
       "",
     ].join("\n"),
-    "about.txt": `${tint.amber(INTRO)}\n\n${FOCUS_SENTENCE}\n\n${THINGS_SENTENCE}\n\nDubai, UAE\n`,
+    "about.txt": `${tint.amber(INTRO)}\n\n${FOCUS_SENTENCE}\n\n${THINGS_SENTENCE}\n\nCairo, Egypt\n`,
     "work.txt": `${WORK.map(
       (entry) =>
         `${tint.bold(entry.company)}  ${tint.dim(entry.period)}\n  ${entry.description}\n  ${link(entry.href, entry.href.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}`,

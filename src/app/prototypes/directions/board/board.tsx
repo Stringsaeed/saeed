@@ -299,7 +299,7 @@ export function Board({ data }: { data: SiteData }) {
             <p className={s.silk}>
               <span>U1 · SAEED-1</span>
               <span>
-                Dubai · <LocalClock />
+                Cairo · <LocalClock />
               </span>
             </p>
             <h1 className={s.intro}>{INTRO}</h1>

@@ -22,7 +22,7 @@ export const TITLE = "Things";
 
 // Draft copy for Saeed to rewrite. The order is the reading order. Joiners
 // ("and", ".", ",") sit at the edges of the rest, so when a clause is
-// still redacted the leads read as a list: I grew up, and live, I listen…
+// still redacted the leads read as a list: I grew up, and lived, I listen…
 export const CLAUSES: ThingClause[] = [
   {
     id: "pyramids",
@@ -37,7 +37,7 @@ export const CLAUSES: ThingClause[] = [
   },
   {
     id: "burj",
-    lead: "and live",
+    lead: "and lived",
     rest: [
       " under the ",
       {

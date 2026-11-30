@@ -324,7 +324,7 @@ export function Tui({ data }: { data: SiteData }) {
     <div className={s.root} ref={rootRef}>
       <header className={s.top}>
         <span>
-          <b>saeed</b>@dubai <i>~/site</i>
+          <b>saeed</b>@cairo <i>~/site</i>
         </span>
         <span className={s.topRight}>
           <LocalClock />

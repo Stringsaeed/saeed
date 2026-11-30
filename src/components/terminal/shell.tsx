@@ -16,7 +16,7 @@ import s from "./terminal.module.css";
 
 function prompt(cwd: string) {
   const where = cwd === HOME ? "~" : cwd.replace(`${HOME}/`, "~/");
-  return `\x1b[38;2;166;217;119msaeed\x1b[0m\x1b[38;2;125;122;114m@dubai\x1b[0m \x1b[38;2;132;203;217m${where}\x1b[0m $ `;
+  return `\x1b[38;2;166;217;119msaeed\x1b[0m\x1b[38;2;125;122;114m@cairo\x1b[0m \x1b[38;2;132;203;217m${where}\x1b[0m $ `;
 }
 
 async function readPosts(data: SiteData) {
